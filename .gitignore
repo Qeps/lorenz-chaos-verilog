@@ -72,4 +72,16 @@ xvlog.*
 ## checkpoint files
 *.dcp
 
+chaotic_oscillator/chaotic_oscillator.sim/
+chaotic_oscillator/chaotic_oscillator.cache/
+chaotic_oscillator/chaotic_oscillator.hw/
+chaotic_oscillator/chaotic_oscillator.ip_user_files/
+*.wdb
+*.log
+*.jou
+*.rpt
+.Xil/
+vivado.runs/
+
+
 
